@@ -4,7 +4,7 @@
 #include "MaterialDomain.h"
 #include "PostProcess/PostProcessMaterialInputs.h"
 #include "Runtime/Renderer/Private/SceneRendering.h"
-
+#include "Runtime/Launch/Resources/Version.h"
 #include "EGP_GetMaterialShader.h"
 
 /*

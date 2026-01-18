@@ -1,8 +1,9 @@
 #include "EGP_CustomRenderPasses.h"
 
-#include "Engine/TextureRenderTarget.h"
 #include "SceneViewExtensionContext.h"
+#include "TextureResource.h"
 #include "Algo/AllOf.h"
+#include "Components/PrimitiveComponent.h"
 
 
 bool U_EGP_ViewFilter::ShouldRenderFor(const FViewport* viewport) const
@@ -83,7 +84,7 @@ void U_EGP_ViewFilter::RemoveByRenderTarget(UTextureRenderTarget* rt)
 	}
 	else
 	{
-		auto* resource = rt->GameThread_GetRenderTargetResource();
+		FTextureRenderTargetResource* resource = rt->GameThread_GetRenderTargetResource();
 		//Don't interpret an uninitialized resource as a reference to all null render-targets!
 		if (resource != nullptr)
 			RemoveByRenderTarget(resource);
