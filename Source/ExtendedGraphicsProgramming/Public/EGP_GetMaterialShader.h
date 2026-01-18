@@ -1,8 +1,11 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "MaterialDomain.h"
+#include "MaterialShaderType.h"
+#include "MaterialShared.h"
+#include "Materials/Material.h"
 #include "Materials/MaterialRenderProxy.h"
-
 
 namespace EGP
 {

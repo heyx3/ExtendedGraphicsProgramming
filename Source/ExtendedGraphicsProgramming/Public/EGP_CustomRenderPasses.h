@@ -1,10 +1,13 @@
 #pragma once
 
+#include <memory>
+
 #include "CoreMinimal.h"
 #include "SceneViewExtension.h"
 #include "Runtime/Renderer/Private/SceneRendering.h"
 
 #include "ExtendedGraphicsProgramming.h"
+#include "Engine/TextureRenderTarget.h"
 
 #include "EGP_CustomRenderPasses.generated.h"
 

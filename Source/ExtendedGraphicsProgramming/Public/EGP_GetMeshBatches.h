@@ -2,6 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "PrimitiveSceneInfo.h"
+#include "PrimitiveSceneProxy.h"
 #include "Runtime/Renderer/Private/SceneRendering.h"
 
 namespace EGP
