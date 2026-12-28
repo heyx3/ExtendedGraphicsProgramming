@@ -16,7 +16,6 @@ void EGP::impl::FillSimulationMaterialParams(FRDGBuilder& renderGraph,
 	params->PostProcessInput_BilinearSampler = samplerBilinearClamp;
 	
 	FScreenPassTexture blackDummyTex{ GSystemTextures.GetBlackDummy(renderGraph) };
-	renderGraph.RemoveUnusedTextureWarning(blackDummyTex.Texture);
 	for (int i = 0; i < kPostProcessMaterialInputCountMax; ++i)
 	{
 		if (!inputs.Textures[i].Texture || !material->GetRenderingThreadShaderMap()->UsesSceneTexture(PPI_PostProcessInput0 + i))

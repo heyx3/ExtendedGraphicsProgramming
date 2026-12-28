@@ -301,8 +301,8 @@ bool U_EGP_RenderPassSubsystem::DestroyPass_Impl_GameThread(TSubclassOf<U_EGP_Re
 	//Set up a fence so we know when this pass is destroyed.
 	auto* fence = dyingPassFences.Add(
 		TStrongObjectPtr<U_EGP_RenderPass>{ pass },
-		std::make_unique<FRenderCommandFence>()
-	).get();
+		MakeUnique<FRenderCommandFence>()
+	).Get();
 	
 	//Go to the render thread to finish cleanup.
 	auto* world = GetWorld();

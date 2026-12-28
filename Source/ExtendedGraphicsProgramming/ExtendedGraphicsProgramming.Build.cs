@@ -1,4 +1,5 @@
-﻿using UnrealBuildTool;
+﻿using System.IO;
+using UnrealBuildTool;
 
 public class ExtendedGraphicsProgramming : ModuleRules
 {
@@ -16,6 +17,11 @@ public class ExtendedGraphicsProgramming : ModuleRules
 			"Slate",
 			"SlateCore",	
 			"Renderer", "RenderCore", "RHICore", "RHI"
+		});
+
+		PrivateIncludePaths.AddRange(new string[]
+		{
+			Path.Combine(GetModuleDirectory("Renderer"), "Internal")
 		});
 	}
 }

@@ -494,7 +494,7 @@ private:
 	TMap<TSubclassOf<U_EGP_RenderPass>, U_EGP_RenderPass*> passes;
 
 	bool DestroyPass_Impl_GameThread(TSubclassOf<U_EGP_RenderPass> type, bool isExternalCall);
-	TMap<TStrongObjectPtr<U_EGP_RenderPass>, std::unique_ptr<FRenderCommandFence>> dyingPassFences;
+	TMap<TStrongObjectPtr<U_EGP_RenderPass>, TUniquePtr<FRenderCommandFence>> dyingPassFences;
 	
 	//Prevents user "destroy pass" calls from interfering with internal destruction logic.
 	bool isCurrentlyDying = false;
